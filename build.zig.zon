@@ -2,12 +2,12 @@
     .paths = .{ "build.zig", "build.zig.zon", "src" },
     .name = .sqlite,
     .fingerprint = 0xb8bb86824e8a3876,
-    .version = "0.5.0-3530400",
+    .version = "0.5.0-3550000",
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .sqlite_amalgamation = .{
-            .url = "https://sqlite.org/2026/sqlite-amalgamation-3530400.zip",
-            .hash = "N-V-__8AAGVtrgCcOcmjrOJnagmnRyMrcKaOo09KbU-vu8w8",
+            .url = "https://sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+            .hash = "N-V-__8AAPRWtQD9EgYrDke0CIdhKw8pWf9S_s3ljxZ_gzhD",
         },
     },
 }
